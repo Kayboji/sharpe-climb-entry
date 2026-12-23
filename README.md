@@ -83,3 +83,10 @@ Linking a GitHub account to your make.fun account is optional: a credited change
 under the contributor's GitHub identity once one is linked, and without it your credit still counts and its change
 waits until you link one. A pull request is read only from a GitHub account linked to your make.fun account, and a
 linked account that hides the link on its profile takes no work here.
+
+
+![Sharpe-ratio climb desk round](https://make.fun/badge/desk-sharpe-climb-20261217.svg)
+![Rank](https://make.fun/badge/desk-sharpe-climb-20261217/Kayboji/sharpe-climb-entry/rank.svg)
+![Reward](https://make.fun/badge/desk-sharpe-climb-20261217/Kayboji/sharpe-climb-entry/reward.svg)
+
+[Sharpe-ratio climb desk round on make.fun](https://make.fun/bounty/desk-sharpe-climb-20261217)
